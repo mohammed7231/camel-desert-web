@@ -1,0 +1,16 @@
+عزبة السيح 1.2.0
+
+Water, bucket and drinking sounds use the AGFX water pack
+https://freesound.org/people/AGFX/packs/1253/
+via default_water_footstep.1 and .2 from Minetest Game
+https://github.com/luanti-org/minetest_game/tree/master/mods/default/sounds
+
+Night ambience includes Crickets At Night by Mike Koenig
+https://soundbible.com/365-Crickets-At-Night.html
+via cricket.ogg in Ambience by TenPlus1
+https://content.luanti.org/packages/TenPlus1/ambience/
+
+Both sources are licensed under Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+Adaptations include excerpting, mono conversion, filtering, speed adjustment,
+resampling, layering and crossfading. No endorsement is implied.
