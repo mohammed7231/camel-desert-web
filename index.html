@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta name="cd-version" content="2.0.0 (200)">
+<meta name="cd-version" content="2.1.0 (210)">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -32,13 +32,13 @@ var canvas=document.getElementById("c");
 var mobile=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
 var config={
   arguments:[],
-  dataUrl:"Build/WebGL.data.unityweb",
-  frameworkUrl:"Build/WebGL.framework.js.unityweb",
-  codeUrl:"Build/WebGL.wasm.unityweb",
+  dataUrl:"Build/WebGL.data.unityweb?v=210",
+  frameworkUrl:"Build/WebGL.framework.js.unityweb?v=210",
+  codeUrl:"Build/WebGL.wasm.unityweb?v=210",
   streamingAssetsUrl:"StreamingAssets",
   companyName:"Camel Desert",
   productName:"عزبة السيح",
-  productVersion:"2.0.0",
+  productVersion:"2.1.0",
   autoSyncPersistentDataPath:true,
   // Smoothness first: cap the backbuffer resolution.
   devicePixelRatio:Math.min(window.devicePixelRatio||1, mobile?1.5:1.25),
